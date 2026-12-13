@@ -1,3 +1,5 @@
+<img src="./assets/banner.svg" width="100%" alt="Crypto Telegram">
+
 **English** · [Русский](README.md) · [Azərbaycan](README_AZ.md)
 
 <div align="center">
